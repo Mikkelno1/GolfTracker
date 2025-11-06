@@ -2,8 +2,8 @@ package org.example;
 
 public class Player {
 
-    String name;
-    double handicap;
+    final String name;
+    final double handicap;
 
     /**
      * Player constructor

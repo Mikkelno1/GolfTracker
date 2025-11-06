@@ -29,8 +29,7 @@ public class PlayerCreation {
         }
 
         for (Player p : players) {
-            System.out.println("Name: " + p.name + "\nHandicap: " + p.handicap);
-            System.out.println();
+            System.out.println("\n" + "Name: " + p.name + "\nHandicap: " + p.handicap);
         }
     }
 }
